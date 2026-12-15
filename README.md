@@ -45,6 +45,7 @@
 *   **[smailpro.com](https://smailpro.com/temporary-email)**：几秒内生成一次性 Gmail 和 Outlook 邮箱地址。
 *   **[22.do](https://22.do/)**：提供临时、安全、匿名且免费的电子邮件地址。
 *   **[www.emailnator.com](https://www.emailnator.com/)**：提供真实的Gmail临时电子邮件地址，防止垃圾邮件。
+*   **[mail.4w.ink](https://mail.4w.ink/)**：免费匿名临时邮箱，无需注册，支持中英文界面、自定义前缀与多域名后缀，邮件实时接收并自动清理，提供 API 与高级套餐。
 *  **[rootsh.com](https://rootsh.com/)**：提供临时邮箱、10分钟邮箱等服务，支持自动刷新接收。
 *  **[tempmail100.com](https://tempmail100.com/zh-cn/)**：无需注册，提供安全、匿名的临时邮箱。
 
